@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Collaboration"
+  short_description: "协同检索前沿论文、审计代码与实验并生成可追溯的博士论文大纲"
+  default_prompt: "用 $research-collaboration 从当前代码、已有测试与前沿论文中提炼贡献，选择应用场景，并产出实验计划和逐节论文大纲。"
